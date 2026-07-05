@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "563952395553",
+    "project_id": "brzzi-restaurant",
+    "storage_bucket": "brzzi-restaurant.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563952395553:android:1da6ac53b78c12f5234a60",
+        "android_client_info": {
+          "package_name": "com.brzzi.courier"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXhhHJswdZP61YwBDP7N_SAy0-IcsBMnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563952395553:android:ba84d727f0801f35234a60",
+        "android_client_info": {
+          "package_name": "com.brzzi.restaurant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXhhHJswdZP61YwBDP7N_SAy0-IcsBMnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

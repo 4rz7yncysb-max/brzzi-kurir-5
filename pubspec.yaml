@@ -1,0 +1,41 @@
+name: brzzi_courier
+description: "Brzzi Courier app"
+publish_to: "none"
+version: 1.0.0+2
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.1.0
+  video_player: ^2.9.2
+  supabase_flutter: ^2.8.1
+  firebase_core: ^4.10.0
+  firebase_messaging: ^16.3.0
+  url_launcher: ^6.3.1
+  flutter_local_notifications: ^18.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: "^0.14.3"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/videos/
+    - assets/icon/
+  config:
+    enable-swift-package-manager: false
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#D32F26"
+  adaptive_icon_foreground: "assets/icon/app_foreground.png"
+  remove_alpha_ios: true
